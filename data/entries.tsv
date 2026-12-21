@@ -31,6 +31,7 @@ pinecone	Milvus	milvus-io/milvus	Distributed vector database built for billion-s
 pinecone	pgvector	pgvector/pgvector	Vector similarity search inside Postgres
 pinecone	Qdrant	qdrant/qdrant	Rust vector database with filtering and hybrid search
 pinecone	Weaviate	weaviate/weaviate	Vector database with hybrid search and built-in vectorizers
+langsmith	ai-panel	ai-dashboad/ai-panel	Self-hosted AI API gateway with OpenAI- and Anthropic-compatible endpoints, key-pool failover and usage metering
 langsmith	Helicone	Helicone/helicone	LLM gateway with logging, caching and cost tracking
 langsmith	Langfuse	langfuse/langfuse	Traces, evals, prompt management and metrics for LLM apps
 langsmith	OpenLLMetry	traceloop/openllmetry	OpenTelemetry-based instrumentation for LLM applications
