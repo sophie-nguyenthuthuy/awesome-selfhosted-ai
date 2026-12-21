@@ -9,7 +9,7 @@
 
 [![CI](https://github.com/sophie-nguyenthuthuy/awesome-selfhosted-ai/actions/workflows/ci.yml/badge.svg)](https://github.com/sophie-nguyenthuthuy/awesome-selfhosted-ai/actions/workflows/ci.yml)
 [![Weekly health check](https://github.com/sophie-nguyenthuthuy/awesome-selfhosted-ai/actions/workflows/health.yml/badge.svg)](https://github.com/sophie-nguyenthuthuy/awesome-selfhosted-ai/actions/workflows/health.yml)
-![Entries](https://img.shields.io/badge/entries-46-blue)
+![Entries](https://img.shields.io/badge/entries-47-blue)
 
 **Adding a tool is a one-line PR** — append one line to
 [`data/entries.tsv`](data/entries.tsv) and CI does the rest
@@ -108,6 +108,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md).
 
 *Tracing, evals and prompt management for LLM apps.*
 
+- **[ai-panel](https://github.com/ai-dashboad/ai-panel)** — Self-hosted AI API gateway with OpenAI- and Anthropic-compatible endpoints, key-pool failover and usage metering
 - **[Helicone](https://github.com/Helicone/helicone)** — LLM gateway with logging, caching and cost tracking
 - **[Langfuse](https://github.com/langfuse/langfuse)** — Traces, evals, prompt management and metrics for LLM apps
 - **[OpenLLMetry](https://github.com/traceloop/openllmetry)** — OpenTelemetry-based instrumentation for LLM applications
